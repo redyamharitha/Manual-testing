@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CraveDash — Food Delivery Web Application</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" id="nav-brand">
+        <span class="brand-icon" aria-hidden="true">🍽️</span>
+        <span class="brand-text">Crave<strong>Dash</strong></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#home" data-route="home" class="nav-link active" id="nav-home">Home</a>
+        <a href="#restaurants" data-route="restaurants" class="nav-link" id="nav-restaurants">Restaurants</a>
+        <a href="#orders" data-route="orders" class="nav-link hidden" id="nav-orders">My Orders</a>
+        <a href="#profile" data-route="profile" class="nav-link hidden" id="nav-profile">Profile</a>
+        <a href="#admin" data-route="admin" class="nav-link hidden" id="nav-admin">Admin</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn-cart" id="btn-open-cart" type="button" aria-label="Open Cart">
+          <span>🛒</span>
+          <span class="cart-label">Cart</span>
+          <span class="cart-badge" id="cart-badge">0</span>
+        </button>
+
+        <div id="auth-guest-actions" class="auth-actions">
+          <button class="btn btn-outline btn-sm" id="btn-open-login" type="button">Log In</button>
+          <button class="btn btn-primary btn-sm" id="btn-open-register" type="button">Sign Up</button>
+        </div>
+
+        <div id="auth-user-actions" class="auth-actions hidden">
+          <span class="user-greeting" id="user-greeting">Hi, User</span>
+          <button class="btn btn-outline btn-sm" id="btn-logout" type="button">Logout</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="app-main" class="main-content" role="main"></main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>CraveDash</strong> — Local Food Delivery Web Application
+        <p class="footer-note">Demo environment • Simulated payments • Local JSON persistence</p>
+      </div>
+      <div class="footer-creds">
+        <span><strong>Demo Customer:</strong> customer@cravedash.com / Customer@123</span>
+        <span><strong>Demo Admin:</strong> admin@cravedash.com / Admin@123</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal Root -->
+  <div id="modal-root" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-card" id="modal-card">
+      <button class="modal-close" id="modal-close" type="button" aria-label="Close modal">×</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Toast Root -->
+  <div id="toast-root" class="toast-container" aria-live="polite"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

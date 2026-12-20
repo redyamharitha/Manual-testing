@@ -1,0 +1,15 @@
+{
+  "name": "cravedash-food-delivery",
+  "version": "1.0.0",
+  "description": "CraveDash - Full-stack Food Delivery Web Application (Node.js + Vanilla JS + JSON Store)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "reset-db": "node -e \"const fs=require('fs'); if(fs.existsSync('data/db.json')) fs.unlinkSync('data/db.json'); console.log('Database reset.');\""
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "QA Demo Project",
+  "license": "MIT"
+}

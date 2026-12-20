@@ -1,0 +1,4 @@
+QA_Documentation/
+data/db.json
+*.log
+.DS_Store
